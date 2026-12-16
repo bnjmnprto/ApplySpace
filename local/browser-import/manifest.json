@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"ApplySpace Posting Import","version":"1.0.0","description":"Export a selected employer posting for review in ApplySpace. No background scraping or submissions.","permissions":["activeTab","scripting"],"action":{"default_popup":"popup.html"}}

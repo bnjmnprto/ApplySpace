@@ -1,0 +1,15 @@
+flowchart LR
+ PublicATS[Permitted employer sources] --> Guard[Bounded extraction and eligibility]
+ Guard --> Saved[Saved local postings]
+ Verified[Reviewed candidate facts] --> Match[Lexical and rules matching]
+ Saved --> Match
+ Match --> Review[Human review]
+ Review --> Docs[Versioned DOCX and PDF]
+ Docs --> Approval[Explicit current-version approval]
+ Approval --> Manifest[Exact upload file manifest]
+ Manifest --> Submit[User-controlled employer handoff]
+ ReadMail[Read-only authorized mail] --> Local[Local classification]
+ Local --> Pending[Proposed tracker update]
+ Pending --> Consent[Explicit user approval]
+ Consent --> Tracker[Canonical application tracker]
+ Tracker --> Analytics[Local analytics and exports]

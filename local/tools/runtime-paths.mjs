@@ -1,0 +1,2 @@
+import {existsSync} from 'node:fs';import {join} from 'node:path';import {homedir} from 'node:os';
+export function pythonPath(){const paths=[process.env.APPLYSPACE_PYTHON,join(homedir(),'.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3'),'/usr/bin/python3'];const path=paths.find(p=>p&&existsSync(p));if(!path)throw Error('Python document/email runtime unavailable. Reinstall the application.');return path;}

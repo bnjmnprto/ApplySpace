@@ -1,0 +1,20 @@
+flowchart TD
+ Native[SwiftUI main application] --> Actions[Explicit local command boundary]
+ Monitor[SwiftUI Monitor] --> Actions
+ Native --> Email[Native email coordinator]
+ Email --> Keychain[Per-account macOS Keychain]
+ Email --> Transport[Read-only IMAP / OAuth helpers]
+ Transport --> Match[Local correspondence rules]
+ Match --> Approval[Pending proposals; user approval]
+ Approval --> Writers[Canonical tracker writers]
+ Actions --> Controller[Persistent search controller / owned process groups]
+ Controller --> ATS[Public ATS adapters and guarded HTTP]
+ ATS --> Posting[Normalized opportunities]
+ Posting --> Evidence[Deterministic extraction / optional guarded AI]
+ Evidence --> Writers
+ Writers --> Files[Private Markdown / TSV / JSON state]
+ Files --> Snapshot[Shared local app-data snapshot]
+ Snapshot --> Native
+ Snapshot --> Monitor
+ Files --> Materials[Versioned documents / hashes / approvals]
+ Files --> Analytics[Cohort analytics / supplementary matching]

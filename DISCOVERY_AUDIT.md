@@ -1,0 +1,7 @@
+# Saved discovery audit
+
+The historical “postings scanned” counter measures cumulative source visits, including repeated fetches. It is not a unique-posting count or a recall denominator. At this checkpoint 447,460 visits accompany 409 unique saved opportunities: 15 active student records, 89 other active roles, 295 screened and 10 expired. The saved count of 13 in earlier screenshots was a prior filtered population, not 378,945 unique relevant internships rejected by a single classifier.
+
+273 saved records have descriptions; 395 have posting dates and 14 do not. Exact URL duplicates: zero. Fifty-four possible repost flags need human review; they are not automatically asserted duplicates. Source health has 88 observations: 57 success, two partial and 29 error, with 172 recorded errors across 13 saved runs. Failed feeds and incomplete employer coverage can cause missed opportunities. Existing permitted ATS adapters, pagination, limits, backoff and source-health reporting are retained; employment classification and configurable US-state evidence parsing were extended.
+
+No new live employer search was run for this release audit. It therefore does not establish live link validity, expanded coverage or discovery recall. An independent, permitted employer census and manually labeled held-out sample remain necessary. Do not inflate counts, bypass employer restrictions or treat generic US remote as statewide verification.

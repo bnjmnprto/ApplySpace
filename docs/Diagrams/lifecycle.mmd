@@ -1,0 +1,10 @@
+stateDiagram-v2
+ [*] --> Discovered
+ Discovered --> Evaluated: explicit evaluation
+ Evaluated --> Review: missing evidence or materials
+ Review --> Prepared: approved current package
+ Prepared --> Applied: user confirms submission
+ Applied --> Interview: approved tracker transition
+ Interview --> Offer
+ Applied --> Rejected
+ Evaluated --> Archived: preserved history
